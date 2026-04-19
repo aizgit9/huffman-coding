@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HuffmanCoding/HuffmanCoding.vcxproj" Id="76685854-13a9-49a2-be5b-65334649e5a2" />
+</Solution>

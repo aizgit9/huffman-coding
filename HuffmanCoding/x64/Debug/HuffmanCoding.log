@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\asher\source\repos\File-Compression\main.c(90,49): warning C4996: 'strdup': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strdup. See online help for details.
+  HuffmanCoding.vcxproj -> C:\Users\asher\source\repos\HuffmanCoding\x64\Debug\HuffmanCoding.exe
